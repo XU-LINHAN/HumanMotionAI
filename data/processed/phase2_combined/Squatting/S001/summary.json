@@ -1,0 +1,17 @@
+{
+  "video": "S001",
+  "missing_keypoints_before": 0,
+  "missing_keypoints_after": 2,
+  "missing_frame_indices_before": [],
+  "missing_frame_indices_after": [],
+  "originally_missing_keypoints_recovered": 0,
+  "outliers_flagged": 8,
+  "outliers_repaired": 6,
+  "ineligible_window_starts": [
+    60,
+    75,
+    90
+  ],
+  "eligible_windows": 11,
+  "total_windows": 14
+}
