@@ -1,0 +1,1412 @@
+[
+  {
+    "kind": "baseline",
+    "method": "control",
+    "seed": 42,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/control/seed_42.pth",
+    "sha256": "2e0dbdb2cc7f18273d38eb9801f5553f828c730552fa6764f7ccac1390a9e4c7"
+  },
+  {
+    "kind": "baseline",
+    "method": "weighted_ce",
+    "seed": 42,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/weighted_ce/seed_42.pth",
+    "sha256": "df100989467dc60d90ff6782d0ab20969796ca3da72c368cde8fc2a90963831f"
+  },
+  {
+    "kind": "baseline",
+    "method": "balanced_sampling",
+    "seed": 42,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 0.6666666666666666,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/balanced_sampling/seed_42.pth",
+    "sha256": "f25bbe1f0341a00a5d23bb6971f1d68872d824a463cc81da53658e5d7e85c9a6"
+  },
+  {
+    "kind": "baseline",
+    "method": "control",
+    "seed": 43,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/control/seed_43.pth",
+    "sha256": "d5076fa74e3b3fde6ef47ea1d3de95526555451adddc24d9b347cdd5dfb334b4"
+  },
+  {
+    "kind": "baseline",
+    "method": "weighted_ce",
+    "seed": 43,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/weighted_ce/seed_43.pth",
+    "sha256": "415ed89b19b5a2ec38436f6eeba3f0abc165e7f07cb0c709d126b495da433ba3"
+  },
+  {
+    "kind": "baseline",
+    "method": "balanced_sampling",
+    "seed": 43,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777777,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.3333333333333333,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/balanced_sampling/seed_43.pth",
+    "sha256": "d62ceb09cc4c86ca9cd7561f6ce1e6c955dabbedf01d8861adfa298680defbd9"
+  },
+  {
+    "kind": "baseline",
+    "method": "control",
+    "seed": 44,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/control/seed_44.pth",
+    "sha256": "f4daf1db2b3d99b2e6a8866946988f2f74e2fa24cc3fd9b5cf69f6142e552488"
+  },
+  {
+    "kind": "baseline",
+    "method": "weighted_ce",
+    "seed": 44,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 0.6666666666666666,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/weighted_ce/seed_44.pth",
+    "sha256": "a4e2ab2a0ac83fc5e809c3896aca042b04a7f710c3a63a32a7bf583702ddd38f"
+  },
+  {
+    "kind": "baseline",
+    "method": "balanced_sampling",
+    "seed": 44,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/balanced_sampling/seed_44.pth",
+    "sha256": "951c8a4ce4bedb5275bbccba6cf186504686a04882eb56e2a40abd6b41c50860"
+  },
+  {
+    "kind": "baseline",
+    "method": "control",
+    "seed": 45,
+    "epoch": 4,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/control/seed_45.pth",
+    "sha256": "e93b68b2ba6f4e916d3b4079df6bd69331411d5c8c6ff038d2d681de256f8105"
+  },
+  {
+    "kind": "baseline",
+    "method": "weighted_ce",
+    "seed": 45,
+    "epoch": 4,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/weighted_ce/seed_45.pth",
+    "sha256": "fa5eab38c7fcabefe4d4781d1b72df92c6d22cbdf11b99509b664ef62db97b7e"
+  },
+  {
+    "kind": "baseline",
+    "method": "balanced_sampling",
+    "seed": 45,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777777,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.3333333333333333,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/balanced_sampling/seed_45.pth",
+    "sha256": "b7a7b763297e2c95df0d67fc633a20dff0563bc8cef6d267a0e97f992d30888f"
+  },
+  {
+    "kind": "baseline",
+    "method": "control",
+    "seed": 46,
+    "epoch": 2,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/control/seed_46.pth",
+    "sha256": "480416adc76f029a3bb0e138ccd3f9288dbc1123ccc3da764857b703ed8a5260"
+  },
+  {
+    "kind": "baseline",
+    "method": "weighted_ce",
+    "seed": 46,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/weighted_ce/seed_46.pth",
+    "sha256": "bb9578055a86ed23d635d366af250077d8fea08df1a53db09af6086c225bfa5c"
+  },
+  {
+    "kind": "baseline",
+    "method": "balanced_sampling",
+    "seed": 46,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777777,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.3333333333333333,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/balanced_sampling/seed_46.pth",
+    "sha256": "654d0450a432bde5d0a71bc2109094ab6176b0a5c5670db60f43c6b877e4223e"
+  },
+  {
+    "kind": "enhanced",
+    "method": "control",
+    "seed": 42,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/control/seed_42.pth",
+    "sha256": "4d6270eeab831eb23759b5cc717d28e2968aaa30641f7e68de5b1ebd13523767"
+  },
+  {
+    "kind": "enhanced",
+    "method": "weighted_ce",
+    "seed": 42,
+    "epoch": 3,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/weighted_ce/seed_42.pth",
+    "sha256": "b4691b29d9c64e86db33b2bf429f621cc1ca428d46a4f4650f95c325f29c6751"
+  },
+  {
+    "kind": "enhanced",
+    "method": "balanced_sampling",
+    "seed": 42,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 0.6666666666666666,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/balanced_sampling/seed_42.pth",
+    "sha256": "f732025de67f399981c127ce41b22ea5e5361bced19427e6b35f0ec7f60abca1"
+  },
+  {
+    "kind": "enhanced",
+    "method": "control",
+    "seed": 43,
+    "epoch": 2,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/control/seed_43.pth",
+    "sha256": "266d6b524015b739396529283202902f601723264e5c8e1df8c9be7abce9c191"
+  },
+  {
+    "kind": "enhanced",
+    "method": "weighted_ce",
+    "seed": 43,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/weighted_ce/seed_43.pth",
+    "sha256": "832e7763283fae5404373fb9064b330810e089b32016e1cc41e7b9aaf8792bd2"
+  },
+  {
+    "kind": "enhanced",
+    "method": "balanced_sampling",
+    "seed": 43,
+    "epoch": 3,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/balanced_sampling/seed_43.pth",
+    "sha256": "b021ce8b04d3f18cf0436303e964d4a0dc5df485e68aeca87865460f608456ef"
+  },
+  {
+    "kind": "enhanced",
+    "method": "control",
+    "seed": 44,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/control/seed_44.pth",
+    "sha256": "c3304c0da98cc3b41cf07f998b1168afd44543d3218d3f6a8ac2433b3076ea4d"
+  },
+  {
+    "kind": "enhanced",
+    "method": "weighted_ce",
+    "seed": 44,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.611111111111111,
+      "macro_precision": 0.6666666666666666,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.5,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 0.6666666666666666,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/weighted_ce/seed_44.pth",
+    "sha256": "38d2584e8f8a6e91d8eae109cc9f90052101930257b0af1529fc75dcfa3ccdd5"
+  },
+  {
+    "kind": "enhanced",
+    "method": "balanced_sampling",
+    "seed": 44,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/balanced_sampling/seed_44.pth",
+    "sha256": "b269dbc4f302ce50c75c042cc1dd08b69a548049586fac9f8876cc401fc5316d"
+  },
+  {
+    "kind": "enhanced",
+    "method": "control",
+    "seed": 45,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/control/seed_45.pth",
+    "sha256": "53c2a4ac03ea8ee52e3b9481dd6cb39ff3bc0da6f8a38403ce02181d0fc97286"
+  },
+  {
+    "kind": "enhanced",
+    "method": "weighted_ce",
+    "seed": 45,
+    "epoch": 2,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/weighted_ce/seed_45.pth",
+    "sha256": "7cd12ba31845be81a66d6e96c8b2a9141a2e304f2e674434dbaebd6b987e1ba3"
+  },
+  {
+    "kind": "enhanced",
+    "method": "balanced_sampling",
+    "seed": 45,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777777,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.3333333333333333,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/balanced_sampling/seed_45.pth",
+    "sha256": "a58c25214372a5668f514a9a7f74b9eefb4a84c19ec2f09bf96bc70d70fff3e5"
+  },
+  {
+    "kind": "enhanced",
+    "method": "control",
+    "seed": 46,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777778,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.3333333333333333
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/control/seed_46.pth",
+    "sha256": "5febfb87adff34c22d32fc5e767609970df59674b4455263e4cd2ab7273cedea"
+  },
+  {
+    "kind": "enhanced",
+    "method": "weighted_ce",
+    "seed": 46,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/weighted_ce/seed_46.pth",
+    "sha256": "87e7db5c9489c2f96b3f6165668b1f10ec033f26410ac26200c139b5089c5d9a"
+  },
+  {
+    "kind": "enhanced",
+    "method": "balanced_sampling",
+    "seed": 46,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.6,
+      "macro_f1": 0.6666666666666666,
+      "macro_precision": 0.7777777777777777,
+      "macro_recall": 0.7777777777777777,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 0.3333333333333333,
+        "Squatting": 1.0
+      },
+      "class_recall": {
+        "Walking": 0.3333333333333333,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.5,
+        "Jumping": 0.5,
+        "Squatting": 1.0
+      },
+      "confusion_matrix": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/enhanced/balanced_sampling/seed_46.pth",
+    "sha256": "1714713f3012a65bebefbe92345550fa83677dae76f8ccdcdface3ddbe2684dc"
+  }
+]

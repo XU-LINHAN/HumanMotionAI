@@ -1,0 +1,195 @@
+{
+  "checkpoint_sha256": {
+    "baseline": "7c2f1557ec2900466331efc2427c3348d558b117c652934f47b64cfc5f28f490",
+    "enhanced": "9a4876e51b23019495415df0e612da13c2998d1eb44fa0689868f6a7b7484930"
+  },
+  "unique_sources": 18,
+  "min_mean_knee_degrees_in_jump_windows": {
+    "J001": 57.41153335571289,
+    "J002": 152.64892578125,
+    "J003": 148.65464782714844,
+    "J004": 145.67372131347656,
+    "J005": 92.3526382446289
+  },
+  "split_counts": {
+    "train": {
+      "Walking": 3,
+      "Jumping": 3,
+      "Squatting": 4
+    },
+    "validation": {
+      "Walking": 3,
+      "Jumping": 1,
+      "Squatting": 1
+    },
+    "test": {
+      "Walking": 1,
+      "Jumping": 1,
+      "Squatting": 1
+    }
+  },
+  "videos": [
+    {
+      "video": "W001",
+      "action": "Walking",
+      "split": "train",
+      "approved_frames": 64,
+      "confident_frames": 58,
+      "paired_windows": 3,
+      "demo_frames": 0
+    },
+    {
+      "video": "W002",
+      "action": "Walking",
+      "split": "train",
+      "approved_frames": 30,
+      "confident_frames": 26,
+      "paired_windows": 1,
+      "demo_frames": 0
+    },
+    {
+      "video": "W003",
+      "action": "Walking",
+      "split": "train",
+      "approved_frames": 39,
+      "confident_frames": 36,
+      "paired_windows": 1,
+      "demo_frames": 0
+    },
+    {
+      "video": "W004",
+      "action": "Walking",
+      "split": "validation",
+      "approved_frames": 96,
+      "confident_frames": 96,
+      "paired_windows": 5,
+      "demo_frames": 0
+    },
+    {
+      "video": "W005",
+      "action": "Walking",
+      "split": "validation",
+      "approved_frames": 145,
+      "confident_frames": 145,
+      "paired_windows": 8,
+      "demo_frames": 0
+    },
+    {
+      "video": "W006",
+      "action": "Walking",
+      "split": "validation",
+      "approved_frames": 32,
+      "confident_frames": 32,
+      "paired_windows": 1,
+      "demo_frames": 0
+    },
+    {
+      "video": "W007",
+      "action": "Walking",
+      "split": "test",
+      "approved_frames": 37,
+      "confident_frames": 37,
+      "paired_windows": 1,
+      "demo_frames": 37
+    },
+    {
+      "video": "J001",
+      "action": "Jumping",
+      "split": "test",
+      "approved_frames": 40,
+      "confident_frames": 40,
+      "paired_windows": 1,
+      "demo_frames": 40
+    },
+    {
+      "video": "J002",
+      "action": "Jumping",
+      "split": "train",
+      "approved_frames": 60,
+      "confident_frames": 60,
+      "paired_windows": 3,
+      "demo_frames": 0
+    },
+    {
+      "video": "J003",
+      "action": "Jumping",
+      "split": "train",
+      "approved_frames": 60,
+      "confident_frames": 60,
+      "paired_windows": 3,
+      "demo_frames": 0
+    },
+    {
+      "video": "J004",
+      "action": "Jumping",
+      "split": "train",
+      "approved_frames": 60,
+      "confident_frames": 60,
+      "paired_windows": 3,
+      "demo_frames": 0
+    },
+    {
+      "video": "J005",
+      "action": "Jumping",
+      "split": "validation",
+      "approved_frames": 60,
+      "confident_frames": 60,
+      "paired_windows": 3,
+      "demo_frames": 0
+    },
+    {
+      "video": "S001",
+      "action": "Squatting",
+      "split": "train",
+      "approved_frames": 497,
+      "confident_frames": 497,
+      "paired_windows": 32,
+      "demo_frames": 0
+    },
+    {
+      "video": "S002",
+      "action": "Squatting",
+      "split": "validation",
+      "approved_frames": 210,
+      "confident_frames": 210,
+      "paired_windows": 13,
+      "demo_frames": 0
+    },
+    {
+      "video": "S003",
+      "action": "Squatting",
+      "split": "train",
+      "approved_frames": 210,
+      "confident_frames": 210,
+      "paired_windows": 13,
+      "demo_frames": 0
+    },
+    {
+      "video": "S004",
+      "action": "Squatting",
+      "split": "test",
+      "approved_frames": 110,
+      "confident_frames": 110,
+      "paired_windows": 6,
+      "demo_frames": 110
+    },
+    {
+      "video": "S005",
+      "action": "Squatting",
+      "split": "train",
+      "approved_frames": 210,
+      "confident_frames": 210,
+      "paired_windows": 13,
+      "demo_frames": 0
+    },
+    {
+      "video": "S006",
+      "action": "Squatting",
+      "split": "train",
+      "approved_frames": 133,
+      "confident_frames": 133,
+      "paired_windows": 7,
+      "demo_frames": 0
+    }
+  ]
+}

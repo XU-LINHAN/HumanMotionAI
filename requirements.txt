@@ -1,13 +1,9 @@
-# Python 3.12, Windows x64.
+# Python 3.12. Install a torch build first if a CUDA wheel is needed.
+torch==2.9.1
 mediapipe==0.10.21
-# Provides cv2. Stay on the NumPy 1.x-compatible OpenCV release.
 opencv-contrib-python==4.11.0.86
-# Viser requires this separate distribution. Match the shared cv2 build.
-opencv-python==4.11.0.86
 numpy==1.26.4
 scipy==1.15.3
 matplotlib==3.10.3
-viser==1.0.0
-# MediaPipe 0.10.21 uses JAX; keep a NumPy 1.x-compatible pair.
 jax==0.4.38
 jaxlib==0.4.38

@@ -1,0 +1,50 @@
+{
+  "archive_sha256": "c126c85fad482881dbd939e52d798175b04c36423fb646862c92f8ddc13be0b0",
+  "files_verified": 51,
+  "classes": [
+    "Walking",
+    "Jumping",
+    "Squatting"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "baseline",
+    "enhanced"
+  ],
+  "methods": [
+    "control",
+    "weighted_ce",
+    "balanced_sampling"
+  ],
+  "window": 30,
+  "stride": 15,
+  "epochs": 30,
+  "batch": 16,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.9.1+cu128",
+  "training_counts": [
+    5,
+    9,
+    65
+  ],
+  "training_weights": [
+    5.266666889190674,
+    2.9259259700775146,
+    0.40512821078300476
+  ],
+  "draws_per_epoch": 79,
+  "sampling": "Inverse frequency per window, replacement only in balanced_sampling",
+  "epoch_selection": "Validation accuracy, then macro F1, then earliest",
+  "method_selection": "Mean validation macro F1, then mean accuracy, then protocol method and model order",
+  "primary_checkpoint_seed": 42,
+  "test_evaluated": false
+}

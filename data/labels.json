@@ -1,0 +1,543 @@
+[
+  {
+    "video_id": "W001",
+    "action": "Walking",
+    "split": "train",
+    "participant_id": "kth-person01",
+    "session_id": "kth-d1-unknown-session",
+    "recording_id": "kth-person01-walking-d1",
+    "sha256": "b6bf776799e061d0ae56f48e7b8197faab9c901201162fd1a1aa9adf4252472f",
+    "released": false,
+    "local_interval": [
+      14,
+      78
+    ],
+    "source_page": "https://www.csc.kth.se/cvap/actions/",
+    "source_interval": [
+      11,
+      65
+    ],
+    "window_starts": [
+      14,
+      29,
+      44
+    ],
+    "fps": 30.0,
+    "archive_member": "person01_walking_d1_uncomp.avi",
+    "pose_digest": "7f79dcf93452f9365e5ff0142ad96dc49d60b186830af5a4a6fc92f437e5ac17",
+    "original_sha256": "68634c2edc2219b20b2a83fdba2262f5614ca7db753d464e42e304e37c5dbd04"
+  },
+  {
+    "video_id": "W002",
+    "action": "Walking",
+    "split": "train",
+    "participant_id": "kth-person04",
+    "session_id": "kth-d1-unknown-session",
+    "recording_id": "kth-person04-walking-d1",
+    "sha256": "30e0db5cb4fdd3ebdc4cb3bebeb8eab514eeb6d0efe98d8f03544ed908269a77",
+    "released": false,
+    "local_interval": [
+      38,
+      68
+    ],
+    "source_page": "https://www.csc.kth.se/cvap/actions/",
+    "source_interval": [
+      31,
+      56
+    ],
+    "window_starts": [
+      38
+    ],
+    "fps": 30.0,
+    "archive_member": "person04_walking_d1_uncomp.avi",
+    "pose_digest": "e7611ff0e46d4ad82b80fee5cb3e61828bc32067c168e294339d2d41cbece7cd",
+    "original_sha256": "66b6f88da70270c7327087020910119c62ca0374cf436ead6c92b65bff8075df"
+  },
+  {
+    "video_id": "W003",
+    "action": "Walking",
+    "split": "train",
+    "participant_id": "kth-person09",
+    "session_id": "kth-d1-unknown-session",
+    "recording_id": "kth-person09-walking-d1",
+    "sha256": "51cb49c231803802c53410362a872aa8cc3246a784b6834ffd31c93bf5d0d87d",
+    "released": false,
+    "local_interval": [
+      491,
+      530
+    ],
+    "source_page": "https://www.csc.kth.se/cvap/actions/",
+    "source_interval": [
+      409,
+      441
+    ],
+    "window_starts": [
+      491
+    ],
+    "fps": 30.0,
+    "archive_member": "person09_walking_d1_uncomp.avi",
+    "pose_digest": "8ca14715914ae76c8834027649195a6798e1c7662ea246d6bafc2364e5066f6d",
+    "original_sha256": "308dc99f0bbfcc5b1d2b11c5d0e49552b14d5a097a561318590df90123a8e64f"
+  },
+  {
+    "video_id": "W004",
+    "action": "Walking",
+    "split": "validation",
+    "participant_id": "toaga-oaw03",
+    "session_id": "toaga-unknown-cross-subject-session",
+    "recording_id": "toaga-oaw03",
+    "sha256": "5e33803778a5fea79515891bc352aeb12a293c56e30979276ca7d6a7bbe421f0",
+    "released": true,
+    "local_interval": [
+      364,
+      460
+    ],
+    "source_page": "https://springernature.figshare.com/articles/dataset/Walking_videos/19929893",
+    "source_interval": [
+      364,
+      460
+    ],
+    "window_starts": [
+      364,
+      379,
+      394,
+      409,
+      424
+    ],
+    "fps": 29.0,
+    "archive_member": "Videos/OAW03-bottom.mp4",
+    "pose_digest": "a50f89f7f561c0fcf72ca480b5f582248ad03a0aa4117f95ddf63a3b7cbc6c52"
+  },
+  {
+    "video_id": "W005",
+    "action": "Walking",
+    "split": "validation",
+    "participant_id": "toaga-oaw06",
+    "session_id": "toaga-unknown-cross-subject-session",
+    "recording_id": "toaga-oaw06",
+    "sha256": "be66266102f23b8fc6e24eacd2a15bf0d64bf28b4cd232bf75cfd1bd1515a56d",
+    "released": true,
+    "local_interval": [
+      530,
+      675
+    ],
+    "source_page": "https://springernature.figshare.com/articles/dataset/Walking_videos/19929893",
+    "source_interval": [
+      530,
+      675
+    ],
+    "window_starts": [
+      530,
+      545,
+      560,
+      575,
+      590,
+      605,
+      620,
+      635
+    ],
+    "fps": 30.0,
+    "archive_member": "Videos/OAW06-bottom.mp4",
+    "pose_digest": "e76973b0ab41a7ccf2bbe9be8fec0398dbff9a55523f0ad7c5e5525f9d9de6c1"
+  },
+  {
+    "video_id": "W006",
+    "action": "Walking",
+    "split": "validation",
+    "participant_id": "toaga-oaw09",
+    "session_id": "toaga-unknown-cross-subject-session",
+    "recording_id": "toaga-oaw09",
+    "sha256": "d873ec0861cc538871050becd0fefbb54b97f36772d24a8c5853383f089979eb",
+    "released": true,
+    "local_interval": [
+      349,
+      381
+    ],
+    "source_page": "https://springernature.figshare.com/articles/dataset/Walking_videos/19929893",
+    "source_interval": [
+      349,
+      381
+    ],
+    "window_starts": [
+      349
+    ],
+    "fps": 30.0,
+    "archive_member": "Videos/OAW09-top.mp4",
+    "pose_digest": "e39483b45193c818451423f25c8a953433c9a1618a23d453cad590b6c22ee8d0"
+  },
+  {
+    "video_id": "W007",
+    "action": "Walking",
+    "split": "test",
+    "participant_id": "commons-unresolved-participants",
+    "session_id": "sgu18ify-walking",
+    "recording_id": "sgu18ify-walking",
+    "sha256": "dfa4149d39782e93ceee38fa02675ecc4564ef62a7aa2407e6fd8e656736ad2f",
+    "released": true,
+    "local_interval": [
+      5,
+      42
+    ],
+    "source_page": "https://commons.wikimedia.org/wiki/File:Walking_in_the_sands.webm",
+    "source_interval": [
+      285,
+      322
+    ],
+    "window_starts": [
+      5
+    ],
+    "fps": 30.0,
+    "pose_digest": "72562d00b685683456254dafad88e664212a593f1b66d2e91c0fdb7271804a92"
+  },
+  {
+    "video_id": "J001",
+    "action": "Jumping",
+    "split": "test",
+    "participant_id": "commons-unresolved-participants",
+    "session_id": "army-acft-2018",
+    "recording_id": "army-acft-2018",
+    "sha256": "c96a5cc0ee1116e99c842f567f58c102586f5be0436d6299583cb1bbf7fa23c3",
+    "released": true,
+    "local_interval": [
+      29,
+      69
+    ],
+    "source_page": "https://commons.wikimedia.org/wiki/File:Conditioning_Drill_1-_Power_Jump.webm",
+    "source_interval": [
+      1444,
+      1484
+    ],
+    "window_starts": [
+      29
+    ],
+    "fps": 29.97,
+    "pose_digest": "4df30f1bc5a557ee856a46702b8c02ac660be23462ff13436eddacb803653637"
+  },
+  {
+    "video_id": "J002",
+    "action": "Jumping",
+    "split": "train",
+    "participant_id": "mmfit-p1",
+    "session_id": "mmfit-w04",
+    "recording_id": "mmfit-w04-rgb",
+    "sha256": "da42266c874946407e2894f56c3e156bfbc21d8ca98b05b3e65488f55fdf9b06",
+    "released": true,
+    "local_interval": [
+      0,
+      60
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      2539,
+      2599
+    ],
+    "window_starts": [
+      0,
+      15,
+      30
+    ],
+    "fps": 30.0,
+    "pose_digest": "fb120b812819611f23882dd4402ad538bc0b45004b6c96acd19d1110588963f3"
+  },
+  {
+    "video_id": "J003",
+    "action": "Jumping",
+    "split": "train",
+    "participant_id": "mmfit-p6",
+    "session_id": "mmfit-w17",
+    "recording_id": "mmfit-w17-rgb",
+    "sha256": "bd690ab175c30744d1ce54c0e8a9d671a107ca20083077a4d1b4393d6ba99ce9",
+    "released": true,
+    "local_interval": [
+      0,
+      60
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      1818,
+      1878
+    ],
+    "window_starts": [
+      0,
+      15,
+      30
+    ],
+    "fps": 30.0,
+    "pose_digest": "ecbadab34c66f0b20ac6f4e625ea92d06579023f304777f4b4322b36878fe2c9"
+  },
+  {
+    "video_id": "J004",
+    "action": "Jumping",
+    "split": "train",
+    "participant_id": "mmfit-p7",
+    "session_id": "mmfit-w18",
+    "recording_id": "mmfit-w18-rgb",
+    "sha256": "df4dc6d484734691a263f5922040793642cb0eeccb4056ceff807f3fa81d04dc",
+    "released": true,
+    "local_interval": [
+      0,
+      60
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      1544,
+      1604
+    ],
+    "window_starts": [
+      0,
+      15,
+      30
+    ],
+    "fps": 30.0,
+    "pose_digest": "01305053590aed051ac098439e32de7ddb13583343df0be0581aec5b86e8ef91"
+  },
+  {
+    "video_id": "J005",
+    "action": "Jumping",
+    "split": "validation",
+    "participant_id": "mmfit-p9",
+    "session_id": "mmfit-w20",
+    "recording_id": "mmfit-w20-rgb",
+    "sha256": "5bdc07ddf291904e70d676e1bea59fbc2fe01811047e4423e101c16ccb69317a",
+    "released": true,
+    "local_interval": [
+      0,
+      60
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      1706,
+      1766
+    ],
+    "window_starts": [
+      0,
+      15,
+      30
+    ],
+    "fps": 30.0,
+    "pose_digest": "33270b1d2d4973d54a111ff3f75d4c35eb7ae52a742d02e62498f0c07f3e34f2"
+  },
+  {
+    "video_id": "S001",
+    "action": "Squatting",
+    "split": "train",
+    "participant_id": "mmfit-p8",
+    "session_id": "mmfit-w19",
+    "recording_id": "mmfit-w19-rgb",
+    "sha256": "acf8d306a6810f2c68e80128b0e302a7cc6c1100323e81e1eaf0b450d4c4a2c5",
+    "released": true,
+    "local_interval": [
+      0,
+      497
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      1014,
+      1511
+    ],
+    "window_starts": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180,
+      195,
+      210,
+      225,
+      240,
+      255,
+      270,
+      285,
+      300,
+      315,
+      330,
+      345,
+      360,
+      375,
+      390,
+      405,
+      420,
+      435,
+      450,
+      465
+    ],
+    "fps": 30.0,
+    "pose_digest": "5567e418ec3c9d284d02b54ed84633cfc1257f8781ad09bcf0f3f55f23516e9f"
+  },
+  {
+    "video_id": "S002",
+    "action": "Squatting",
+    "split": "validation",
+    "participant_id": "mmfit-p2",
+    "session_id": "mmfit-w05",
+    "recording_id": "mmfit-w05-rgb",
+    "sha256": "d3c7b8f9f894ff5ecb6a11307a1f29422401e85aa766c00ffcad75f301f916c2",
+    "released": true,
+    "local_interval": [
+      0,
+      210
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      2830,
+      3040
+    ],
+    "window_starts": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180
+    ],
+    "fps": 30.0,
+    "pose_digest": "b81b9a3ec0e9e2b4b0ddda818c7ea5ffed095462df1fcd567fe1fd0a02bc2739"
+  },
+  {
+    "video_id": "S003",
+    "action": "Squatting",
+    "split": "train",
+    "participant_id": "mmfit-p3",
+    "session_id": "mmfit-w12",
+    "recording_id": "mmfit-w12-rgb",
+    "sha256": "c8316f66c5effe1cfcaf4049a97aca6a311a6a616dd319feee227ff566421ce4",
+    "released": true,
+    "local_interval": [
+      0,
+      210
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      5812,
+      6022
+    ],
+    "window_starts": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180
+    ],
+    "fps": 30.0,
+    "pose_digest": "4f5212337a5a36aad331ec32344750690c6cf480ea1572e96661799dfa000d09"
+  },
+  {
+    "video_id": "S004",
+    "action": "Squatting",
+    "split": "test",
+    "participant_id": "mmfit-p4",
+    "session_id": "mmfit-w13",
+    "recording_id": "mmfit-w13-rgb",
+    "sha256": "8f5df5bb3f31570715e2e219f15f7cdfc2aeb037c1cb1bec821f16ac939046d6",
+    "released": true,
+    "local_interval": [
+      0,
+      110
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      5540,
+      5650
+    ],
+    "window_starts": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75
+    ],
+    "fps": 30.0,
+    "pose_digest": "359e55084c67a6455de3aa1ecffd932f771bf5e81ba1905dc44894618344246e"
+  },
+  {
+    "video_id": "S005",
+    "action": "Squatting",
+    "split": "train",
+    "participant_id": "mmfit-p0",
+    "session_id": "mmfit-w14",
+    "recording_id": "mmfit-w14-rgb",
+    "sha256": "2dc133e99443277ca6a3f5b5daff44d9abd7de5d504bdf636ea48e679cff8a3c",
+    "released": true,
+    "local_interval": [
+      0,
+      210
+    ],
+    "source_page": "https://zenodo.org/records/7672767",
+    "source_interval": [
+      1626,
+      1836
+    ],
+    "window_starts": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180
+    ],
+    "fps": 30.0,
+    "pose_digest": "1eafe5c6a7a06900ce83323c1c9bb5285f61df2489b6b80218cbbfc050929ea8"
+  },
+  {
+    "video_id": "S006",
+    "action": "Squatting",
+    "split": "train",
+    "participant_id": "rehab26-unresolved-cohort",
+    "session_id": "rehab26-unresolved-session",
+    "recording_id": "rehab26-ex6-camera2",
+    "sha256": "7a1b9142dbb39c785479a5c3a70fc2b09e25f70e5d14817e77b44be8678a5d42",
+    "released": false,
+    "local_interval": [
+      0,
+      133
+    ],
+    "source_page": "https://zenodo.org/records/23018128",
+    "source_interval": [
+      91,
+      224
+    ],
+    "window_starts": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90
+    ],
+    "fps": 30.0,
+    "pose_digest": "5233dc2196a24c7c6d13d34ba5a6a9b3d135195057d40e72031fb7085e5022a7",
+    "original_sha256": "3d9db8de4a034072ebda67c7e3965b1c056f2df9ce61748cc07268e00430b564"
+  }
+]

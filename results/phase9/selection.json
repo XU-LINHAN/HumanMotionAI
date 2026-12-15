@@ -1,0 +1,84 @@
+{
+  "overall": {
+    "kind": "baseline",
+    "method": "weighted_ce",
+    "macro_f1": 0.8222222222222223,
+    "macro_f1_sd": 0.0,
+    "accuracy": 0.8,
+    "accuracy_sd": 0.0,
+    "Walking_recall": 0.6666666666666666,
+    "Jumping_recall": 1.0,
+    "Squatting_recall": 1.0
+  },
+  "by_architecture": {
+    "baseline": {
+      "kind": "baseline",
+      "method": "weighted_ce",
+      "macro_f1": 0.8222222222222223,
+      "macro_f1_sd": 0.0,
+      "accuracy": 0.8,
+      "accuracy_sd": 0.0,
+      "Walking_recall": 0.6666666666666666,
+      "Jumping_recall": 1.0,
+      "Squatting_recall": 1.0
+    },
+    "enhanced": {
+      "kind": "enhanced",
+      "method": "weighted_ce",
+      "macro_f1": 0.7488888888888889,
+      "macro_f1_sd": 0.10231879496196751,
+      "accuracy": 0.72,
+      "accuracy_sd": 0.10954451150103325,
+      "Walking_recall": 0.5333333333333333,
+      "Jumping_recall": 1.0,
+      "Squatting_recall": 1.0
+    }
+  },
+  "representative": {
+    "kind": "baseline",
+    "method": "weighted_ce",
+    "seed": 42,
+    "epoch": 1,
+    "validation": {
+      "accuracy": 0.8,
+      "macro_f1": 0.8222222222222223,
+      "macro_precision": 0.8333333333333334,
+      "macro_recall": 0.8888888888888888,
+      "class_precision": {
+        "Walking": 1.0,
+        "Jumping": 1.0,
+        "Squatting": 0.5
+      },
+      "class_recall": {
+        "Walking": 0.6666666666666666,
+        "Jumping": 1.0,
+        "Squatting": 1.0
+      },
+      "class_f1": {
+        "Walking": 0.8,
+        "Jumping": 1.0,
+        "Squatting": 0.6666666666666666
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "videos": 5
+    },
+    "checkpoint": "checkpoints/baseline/weighted_ce/seed_42.pth",
+    "sha256": "df100989467dc60d90ff6782d0ab20969796ca3da72c368cde8fc2a90963831f"
+  }
+}
